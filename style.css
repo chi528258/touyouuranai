@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600&display=swap');
+:root{--ink:#29242d;--muted:#817783;--paper:#fbf9f6;--ivory:#f3eee7;--line:#ded5cc;--gold:#b49a6a;--purple:#6d5b78;--lav:#eee8f0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Noto Sans JP',sans-serif;line-height:1.75}
+.hero{text-align:center;padding:48px 20px 34px;background:linear-gradient(145deg,#f7f2ec,#eee8f0);border-bottom:1px solid var(--line)}
+.brand-mark{font-family:Georgia,serif;letter-spacing:.18em;font-size:22px;color:var(--purple)}
+.eyebrow,.report-kicker{font-size:10px;letter-spacing:.24em;color:var(--gold);font-weight:600}
+.hero h1,.report h2,.result-head h2{font-family:'Noto Serif JP',serif;font-weight:500;letter-spacing:.12em}
+.hero h1{font-size:clamp(25px,5vw,36px);margin:7px 0}
+.hero p{margin:0;color:var(--muted);font-size:13px}
+.wrap{max-width:900px;margin:0 auto;padding:26px 18px 50px}
+.panel{background:white;border:1px solid var(--line);padding:22px;border-radius:5px;box-shadow:0 8px 30px #4030440a}
+.input-panel label{display:block;font-size:13px;font-weight:600;margin-bottom:8px}
+.input-row{display:flex;gap:10px}
+input[type=date]{flex:1;min-width:0;padding:12px;border:1px solid var(--line);border-radius:3px;background:#fff;font:inherit;color:var(--ink)}
+button{border:0;border-radius:3px;padding:11px 18px;font:inherit;cursor:pointer;letter-spacing:.04em}
+.primary{background:var(--purple);color:#fff}.secondary{background:var(--ivory);color:var(--purple);border:1px solid var(--line)}
+.hint,.small-note{font-size:11px;color:var(--muted);margin:10px 0 0}
+.error{color:#a33b45;font-size:12px;margin:8px 0 0}
+.result-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:34px 0 16px}
+.result-head h2{font-size:24px;margin:3px 0}
+.report{background:#fff;border:1px solid var(--line);padding:clamp(20px,4vw,38px);margin:0 0 22px;box-shadow:0 8px 30px #40304408}
+.report h2{font-size:25px;margin:4px 0 4px}
+.lead{color:var(--muted);font-size:12px;margin:0 0 24px}
+.report h3{font-family:'Noto Serif JP',serif;font-size:16px;font-weight:600;letter-spacing:.08em;border-bottom:1px solid var(--line);padding-bottom:8px;margin:27px 0 14px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pillar{border:1px solid var(--line);background:#fdfcfa;text-align:center;padding:14px 8px}
+.pillar-label{font-size:11px;color:var(--muted);letter-spacing:.12em}
+.pillar-ganzhi{font-family:'Noto Serif JP',serif;font-size:27px;letter-spacing:.12em;margin:8px 0}
+.pillar-parts{font-size:12px;line-height:2}
+.pillar-parts b{color:var(--purple);font-weight:600}
+.human-chart{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;max-width:590px;margin:0 auto}
+.cell{min-height:110px;border:1px solid var(--line);background:linear-gradient(145deg,#fff,#f8f5f1);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px}
+.cell.blank{background:#faf8f5;border-style:dashed}
+.cell-position{font-size:10px;color:var(--muted);letter-spacing:.06em}
+.cell-star{font-family:'Noto Serif JP',serif;font-size:19px;color:var(--purple);font-weight:600;margin:3px 0}
+.cell-kind{font-size:9px;color:var(--gold)}
+.legend{display:flex;gap:18px;justify-content:center;font-size:10px;color:var(--muted);margin-top:10px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--purple)}.dot.minor{background:var(--gold)}
+.count-grid,.element-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.count-card,.element-card{border:1px solid var(--line);padding:12px 14px;background:#fdfcfa}
+.count-label{font-size:11px;color:var(--muted)}.count-value{font-family:Georgia,serif;font-size:24px;color:var(--purple)}
+.element-card{display:flex;align-items:center;gap:12px}
+.element-symbol{font-family:'Noto Serif JP',serif;font-size:22px;color:var(--gold);width:26px}
+.element-name{font-size:12px;flex:1}.element-count{font-family:Georgia,serif;font-size:20px;color:var(--purple)}
+.center-star-card{background:linear-gradient(145deg,#fbf8f4,#f1ebf3);border:1px solid var(--line);padding:clamp(20px,4vw,34px);margin-top:20px}
+.center-star-name{font-family:'Noto Serif JP',serif;font-size:30px;color:var(--purple);letter-spacing:.15em;margin:5px 0 18px}
+.personality-text{white-space:pre-wrap;font-size:13px;line-height:2.05}
+.report-footer{text-align:center;color:var(--purple);font-family:Georgia,serif;letter-spacing:.15em;padding:10px}
+.report-footer span{display:block;font-family:'Noto Sans JP',sans-serif;font-size:10px;letter-spacing:.08em;color:var(--muted)}
+.site-footer{text-align:center;color:#a69ba5;font:10px Georgia,serif;letter-spacing:.2em;padding:24px}
+@media(max-width:600px){.input-row{flex-direction:column}.result-head{align-items:flex-start;flex-direction:column}.pillars{gap:6px}.pillar{padding:10px 4px}.pillar-ganzhi{font-size:22px}.cell{min-height:88px;padding:5px}.cell-star{font-size:16px}.cell-position{font-size:9px}.count-grid,.element-grid{grid-template-columns:1fr}}
+@media print{
+ @page{size:A4;margin:13mm}
+ body{background:#fff;font-size:10pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .hero,.no-print,.site-footer{display:none!important}
+ .wrap{max-width:none;padding:0}
+ #results{display:block!important}
+ .result-head{margin:0 0 10mm}
+ .report{box-shadow:none;border:0;padding:0;margin:0;break-after:page;page-break-after:always}
+ .report:last-of-type{break-after:auto;page-break-after:auto}
+ .page-break{break-after:page}
+ .pillar,.cell,.count-card,.element-card,.center-star-card{break-inside:avoid}
+ .report-footer{display:none}
+}
+
+.center-star-animal{display:block;width:min(100%,260px);height:170px;object-fit:contain;margin:0 auto 18px}
+@media print{
+ body.print-personality-only .report:first-of-type{display:none!important}
+ body.print-personality-only .report:nth-of-type(2){display:block!important;break-after:auto!important;page-break-after:auto!important}
+ body.print-personality-only #results{display:block!important}
+}

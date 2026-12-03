@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1eb">
+  <title>michibiki｜算命学 鑑定書</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="brand-mark">michibiki</div>
+    <div class="eyebrow">PERSONAL READING</div>
+    <h1>算命学 鑑定書</h1>
+    <p>生年月日から、あなたの生まれ持った気の配置を読み解きます。</p>
+  </header>
+
+  <main class="wrap">
+    <section class="panel input-panel no-print">
+      <label for="birth">生年月日</label>
+      <div class="input-row">
+        <input id="birth" type="date" min="1900-01-01" max="2100-12-31" value="1990-05-15">
+        <button id="calcBtn" class="primary">鑑定する</button>
+      </div>
+      <p class="hint">1900年1月1日〜2100年12月31日／出生時間は不要です。入力した生年月日はこの端末内で計算し、送信・保存しません。</p>
+      <p id="error" class="error" role="alert"></p>
+    </section>
+
+    <section id="results" hidden>
+      <div class="result-head">
+        <div>
+          <div class="eyebrow">YOUR CHART</div>
+          <h2 id="resultDate">1990年5月15日</h2>
+        </div>
+        <button id="printBtn" class="secondary no-print">鑑定書を印刷・PDF保存</button>
+      </div>
+
+      <section class="report page-break">
+        <div class="report-kicker">REPORT 01</div>
+        <h2>陰占・陽占 鑑定書</h2>
+        <p class="lead">生年月日から算出した三柱と、人体図に表れる星の配置です。</p>
+
+        <h3>陰占</h3>
+        <div class="pillars" id="pillars"></div>
+        <p class="small-note">蔵干は節入りの日を1日目として数える二十八元方式で表示しています。</p>
+
+        <h3>陽占｜人体図</h3>
+        <div id="humanChart" class="human-chart"></div>
+        <div class="legend">
+          <span><i class="dot major"></i>十大主星</span>
+          <span><i class="dot minor"></i>十二大従星</span>
+        </div>
+
+        <h3>陰陽の数</h3>
+        <div id="yinYang" class="count-grid"></div>
+
+        <h3>五行の数</h3>
+        <div id="fiveElements" class="element-grid"></div>
+        <p class="small-note">集計対象：年・月・日それぞれの天干、地支、採用蔵干（合計9要素）。</p>
+      </section>
+
+      <section class="report page-break">
+        <div class="report-kicker">REPORT 02</div>
+        <h2>中心星からわかる性格</h2>
+        <p class="lead">人体図の中央に位置する中心星をもとにした性格鑑定です。</p>
+        <div class="center-star-card">
+          <div class="eyebrow">YOUR CENTRAL STAR</div>
+          <div id="centerStarName" class="center-star-name"></div>\n          <img id="centerStarAnimal" class="center-star-animal" src="images/tiger.png" alt="中心星の動物イラスト">
+          <div id="centerStarText" class="personality-text"></div>
+        </div>
+      </section>
+      <footer class="report-footer">michibiki <span>自分を知り、自分の道を歩くために。</span></footer>
+    </section>
+    <footer class="site-footer no-print">michibiki · PERSONAL READING</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
